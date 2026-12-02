@@ -1,5 +1,11 @@
 # Auditory Illusion Laboratory
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 A browser-based psychoacoustic laboratory plus the **Infinite Motion** experimental instrument. The Laboratory separates research-grounded classic stimuli from parameter-expanded Lab mode. Infinite Motion deliberately combines or contradicts cyclic pitch, rhythm, spatial, distance and spectral cues for musical use.
 
 ## Included experiments
